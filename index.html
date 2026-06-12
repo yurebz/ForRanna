@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Dia dos Namorados</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <audio id="musica" src="musica.mp3" loop></audio>
+
+    <div id="cenario">
+        <div id="ceu-estrelado"></div>
+    
+        <div class="chao-arvores">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,120 L0,80 L30,100 L50,60 L80,110 L120,40 L160,100 L200,30 L250,110 L300,50 L350,110 L400,20 L450,100 L500,40 L550,110 L600,60 L650,110 L700,30 L750,100 L800,50 L850,110 L900,20 L950,100 L1000,40 L1050,110 L1100,60 L1150,110 L1200,30 L1200,120 Z" fill="#040b16"/>
+            </svg>
+        </div>
+    </div>
+
+    <section id="tela-entrada" class="tela ativa">
+        <div class="container-lanterna text-center">
+            <h1 class="titulo-cinzel texto-principal">Feliz Dia dos Namorados</h1>
+            <p class="subtitulo">Neste dia tão especial, acenda a nossa luz.</p>
+            
+            <div id="lanterna-container" class="lanterna">
+                <div class="luz-lanterna"></div>
+                🏮
+            </div>
+        </div>
+    </section>
+
+    <section id="tela-ceu" class="tela">
+        <div class="header-ceu">
+            <h2 class="titulo-cinzel texto-principal">Nosso Primeiro Dia dos Namorados</h2>
+            <p>Escolha uma estrela...</p>
+            
+            <div class="wrapper-contador">
+                <p class="titulo-contador">Juntos há:</p>
+                <div class="contador-amor">
+                    <div class="tempo-box"><span id="dias">00</span><p>Dias</p></div>
+                    <div class="tempo-box"><span id="horas">00</span><p>Horas</p></div>
+                    <div class="tempo-box"><span id="minutos">00</span><p>Minutos</p></div>
+                    <div class="tempo-box"><span id="segundos">00</span><p>Segundos</p></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="constelacao" class="area-estrelas escondido">
+            <div class="estrela-opcao" style="top: 25%; left: 30%;" data-destino="tela-carta">
+                <span class="tooltip">A Carta</span>
+            </div>
+            <div class="estrela-opcao" style="top: 40%; left: 65%;" data-destino="tela-memorias">
+                <span class="tooltip">Nosso Álbum</span>
+            </div>
+            <div class="estrela-opcao" style="top: 60%; left: 35%;" data-destino="tela-jogo">
+                <span class="tooltip">O Desafio</span>
+            </div>
+            <div class="estrela-opcao especial" style="top: 20%; left: 75%;" data-destino="tela-futuro" id="estrela-futuro">
+                <span class="tooltip">Surpresa (Bloqueado)</span>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="tela-carta" class="tela-conteudo">
+        <div class="glass-container">
+            <button class="btn-voltar" data-destino="tela-ceu">← Voltar</button>
+            <h2 class="titulo-cinzel texto-principal">Tudo o que eu sinto por você</h2>
+            <div class="texto-gigante scroll-suave">
+                <p>Meu amor,</p>
+                <p>Feliz Dia dos Namorados! Quando olho para trás e lembro que começamos a conversar há um ano, percebo o quanto a minha vida mudou. Naquela época, os meus dias eram mais silenciosos, mas desde nossa primeira conversa, você me fez sentir menos solitário. Aos poucos, você foi trazendo a cor e a felicidade de volta para a minha rotina, e hoje, proximo de fazer 4 meses juntos, eu só consigo pensar no quanto sou sortudo.</p>
+                <p>Nenhuma palavra é capaz de descrever a paz que eu sinto quando estou com você. Eu amo cada pequeno detalhe seu. Amo as suas manias, o seu sorriso, a nossa parceria nos jogos e na vida, e o jeito que a sua voz me acalma quando o mundo lá fora parece pesado. Você é minha melhor amiga e o meu porto seguro absoluto.</p>
+                <p>Quero que este seja apenas o primeiro de muitos e muitos Dias dos Namorados que vamos comemorar juntos. Eu te amo muito, e quero passar todo o tempo do mundo ao seu lado. Quero estar com você até o fim e além dele, quem sabe até lá nas estrelas.</p>
+                <p>Ah, e não se esqueça: depois de tudo isso, você ainda me deve muitos beijinhos!</p>
+                <p>Eu te amo com toda a minha alma.</p>
+                <p class="assinatura">Com amor,<br>Yure.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tela-memorias" class="tela-conteudo">
+        <div class="glass-container layout-livro">
+            <button class="btn-voltar" data-destino="tela-ceu">← Voltar</button>
+            <h2 class="titulo-cinzel texto-principal text-center mb-10">Nossos Momentos</h2>
+            
+            <div class="pagina-fixa">
+                <div class="area-imagem">
+                    <img id="img-livro" src="" alt="Nossa memória">
+                </div>
+                
+                <div class="area-texto scroll-suave">
+                    <h3 id="titulo-livro" class="titulo-cinzel"></h3>
+                    <p id="texto-livro"></p>
+                </div>
+                
+                <div class="area-controles">
+                    <button id="btn-ant" class="btn-pagina">❮ Ant</button>
+                    <span id="contador-livro" class="contador">1 / 5</span>
+                    <button id="btn-prox" class="btn-pagina">Próx ❯</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tela-jogo" class="tela-conteudo">
+        <div class="glass-container flex-col">
+            <div class="header-jogo">
+                <button class="btn-voltar" data-destino="tela-ceu" onclick="pararJogo()">← Voltar</button>
+                <div class="placar">Amor: <span id="pontos">0</span>/20</div>
+            </div>
+            <p class="instrucao-jogo">Desvie dos problemas (🌧️, ⚡) e colete o nosso amor (❤️, 🌹) para liberar a surpresa.</p>
+            <div id="area-jogo">
+                <div id="cesta">🧺</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tela-futuro" class="tela-conteudo">
+        <div id="festival-lanternas"></div> 
+        
+        <div class="glass-container flex-col justify-center text-center z-10" id="container-surpresa">
+            <button class="btn-voltar absolute-top-left" data-destino="tela-ceu">← Voltar</button>
+            <h2 class="titulo-cinzel texto-principal destaque-gigante animacao-fade-in delay-1">A Nossa Luz</h2>
+            
+            <div class="texto-gigante scroll-suave mt-20 animacao-fade-in delay-2">
+                <p>No início de tudo, éramos apenas uma luz tímida...</p>
+                <p>Mas nesses últimos meses, o nosso amor se multiplicou e alcançou lugares que eu nunca imaginei.</p>
+                <button class="btn-acao mt-20" id="btn-festival">Liberar as Lanternas ✨</button>
+            </div>
+        </div>
+
+        <div id="mensagem-ceu" class="escondido">
+            <h2 class="titulo-cinzel texto-principal destaque-gigante">Feliz Dia dos Namorados! ❤️</h2>
+            <p class="mt-20 texto-brilho-suave">Você é a luz de todo o meu universo.</p>
+            <p class="nota-especial mt-10">(Domingo vai ganhar algo especial🌟)</p>
+            
+            <button id="btn-reiniciar" class="btn-voltar-inicio mt-20">Voltar ao Início</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
